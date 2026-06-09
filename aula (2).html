@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aula</title>
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: #252222;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      padding: 24px 16px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 480px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 24px;
+    }
+
+    .video-wrapper {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5);
+    }
+
+    .video-wrapper iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+      display: block;
+    }
+
+    .buttons {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .btn {
+      display: block;
+      width: 100%;
+      padding: 16px 20px;
+      background-color: #CFFD0B;
+      color: #1a1a1a;
+      text-align: center;
+      text-decoration: none;
+      font-size: 16px;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      border-radius: 10px;
+      border: none;
+      cursor: pointer;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+      box-shadow: 0 4px 16px rgba(207, 253, 11, 0.25);
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(207, 253, 11, 0.4);
+    }
+
+    .btn:active {
+      transform: translateY(0);
+      box-shadow: 0 2px 8px rgba(207, 253, 11, 0.2);
+    }
+
+    @media (min-width: 600px) {
+      .container {
+        max-width: 640px;
+        gap: 28px;
+      }
+
+      .btn {
+        font-size: 17px;
+        padding: 18px 24px;
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .container {
+        max-width: 760px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="video-wrapper">
+      <iframe
+        src="https://player-vz-d0abe256-8c2.tv.pandavideo.com/embed/?v=f2693ffa-52a5-402c-a526-d33ec8582150"
+        allow="accelerometer; gyroscope; autoplay; encrypted-media; picture-in-picture"
+        allowfullscreen
+      ></iframe>
+    </div>
+
+    <div class="buttons">
+      <a class="btn" href="https://docs.google.com/document/d/1nD7ZY5ysVW4pazEOUr1LcAC0jPEAp0OvDEsw65-8DQY/edit?usp=drivesdk" target="_blank" rel="noopener">
+        Material da Aula
+      </a>
+      <a class="btn" href="https://canva.link/dc7fgti5y7sunl2" target="_blank" rel="noopener">
+        Template Oferta
+      </a>
+    </div>
+  </div>
+</body>
+</html>
